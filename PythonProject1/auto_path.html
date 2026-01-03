@@ -1,0 +1,790 @@
+<html>
+<head>
+<meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<title>Google Maps - gmplot</title>
+<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?libraries=visualization"></script>
+<script type="text/javascript">
+    function initialize() {
+        var map = new google.maps.Map(document.getElementById("map_canvas"), {
+            zoom: 13,
+            center: new google.maps.LatLng(156.788939, 38.089878)
+        });
+
+        var marker_icon_FF0000 = {
+            url: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAiCAYAAACwaJKDAAAABmJLR0QA/wD/AP+gvaeTAAACBklEQVRIia3VzUtUURgH4GdG/AiyZZShtWgXUbSIFtGqRYtqWRLhXyBYf0K6MaJQ2gRtayHtijYpleHKSCgIcRHoIiOSKEzLKea0OOeqTfPlzPzg5Qwz9zz3nXPvPTeneo7gNA4gjyI+Ygbva8z9L2cxi9BHOE+4msY+gliz6biayWE0R7GfMEcoEkJJzRH6CbnY+WiaVxEc6yY8KQOVq8eE7tj1WCV4qIswUyeY1QyhK8JDpWAP1m7vEMzqTkTXkrOZkYOEQoNogXAowiPE2wQuDqC9nktZJu0YSE72XRs2phrsMqup2OkG2vLpRB19DXaZJc3vQHv294Um0e3z8yigsNQkmuYXUMie5/npJtE0fz55YLiXsNHELdUbV2B4+4n2Y/Vmg+itCK4m558MdhBe7hCcJnRGdLDS0ox3E17XCb4h7IngeLX1zuFhD2G5BriytY4Tqmx9WXbh3Tnl99KsLkdwAbtrgVmO4/eDCuCkzd3/TL1glru9hF8lYJFwMoKPdgrCXqzfL0GfR7CIo42gcO9YCXopolONgnAC4W0Cv9l8dVxpBoWFGwmdiOC6Glc8X+3HlKeT6cOzOLzAjyaaBBc602ZzOHZ6vVkQ9kl7Qi6ip1qBwpdrEfwjPnFVU8+awuKrOC7hZ6vQlQ9baM3Ui379HsfVVqKf07jcSvRTGhfrOfgvIP3ECS77BDoAAAAASUVORK5CYII=",
+            labelOrigin: new google.maps.Point(10, 11)
+        };
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794413, 38.089037),
+            title: "Node 0",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.784398, 38.088622),
+            title: "Node 1",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.791121, 38.082644),
+            title: "Node 2",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.798100, 38.089194),
+            title: "Node 3",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.801890, 38.090580),
+            title: "Node 4",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781916, 38.083173),
+            title: "Node 5",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.791633, 38.103026),
+            title: "Node 6",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794276, 38.089416),
+            title: "Node 7",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.805536, 38.089557),
+            title: "Node 8",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.782480, 38.083371),
+            title: "Node 9",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793034, 38.108345),
+            title: "Node 10",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.800989, 38.087606),
+            title: "Node 11",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793353, 38.088028),
+            title: "Node 12",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793980, 38.089141),
+            title: "Node 13",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794386, 38.089278),
+            title: "Node 14",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.801620, 38.085300),
+            title: "Node 15",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.782160, 38.083687),
+            title: "Node 16",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.780292, 38.089219),
+            title: "Node 17",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.776660, 38.088273),
+            title: "Node 18",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781180, 38.083911),
+            title: "Node 19",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.802899, 38.092010),
+            title: "Node 20",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794267, 38.088235),
+            title: "Node 21",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.785317, 38.088509),
+            title: "Node 22",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793802, 38.089509),
+            title: "Node 23",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.809635, 38.094470),
+            title: "Node 24",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.784819, 38.093851),
+            title: "Node 25",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793459, 38.088377),
+            title: "Node 26",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.770446, 38.092309),
+            title: "Node 27",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.792161, 38.106170),
+            title: "Node 28",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.807413, 38.092218),
+            title: "Node 29",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794151, 38.088744),
+            title: "Node 30",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.775877, 38.093925),
+            title: "Node 31",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793841, 38.089055),
+            title: "Node 32",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.786558, 38.086682),
+            title: "Node 33",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.774731, 38.093706),
+            title: "Node 34",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.774804, 38.093672),
+            title: "Node 35",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.782287, 38.083225),
+            title: "Node 36",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781176, 38.083497),
+            title: "Node 37",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793958, 38.088955),
+            title: "Node 38",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.782372, 38.091692),
+            title: "Node 39",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.807648, 38.092228),
+            title: "Node 40",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.783175, 38.089329),
+            title: "Node 41",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.779642, 38.083312),
+            title: "Node 42",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794226, 38.089043),
+            title: "Node 43",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.808586, 38.095939),
+            title: "Node 44",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.776686, 38.089865),
+            title: "Node 45",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794106, 38.088751),
+            title: "Node 46",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.790695, 38.082688),
+            title: "Node 47",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794195, 38.089518),
+            title: "Node 48",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.801511, 38.087137),
+            title: "Node 49",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.791273, 38.082874),
+            title: "Node 50",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.775928, 38.091684),
+            title: "Node 51",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.783799, 38.093836),
+            title: "Node 52",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.786191, 38.095911),
+            title: "Node 53",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793601, 38.089132),
+            title: "Node 54",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.779819, 38.083616),
+            title: "Node 55",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.790048, 38.101913),
+            title: "Node 56",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793972, 38.088828),
+            title: "Node 57",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781644, 38.090451),
+            title: "Node 58",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794486, 38.089316),
+            title: "Node 59",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794336, 38.089626),
+            title: "Node 60",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.802819, 38.090991),
+            title: "Node 61",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793837, 38.089577),
+            title: "Node 62",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781601, 38.081950),
+            title: "Node 63",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.808374, 38.099577),
+            title: "Node 64",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.770968, 38.098851),
+            title: "Node 65",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794276, 38.088221),
+            title: "Node 66",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.794187, 38.089786),
+            title: "Node 67",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.782051, 38.083739),
+            title: "Node 68",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.780739, 38.083680),
+            title: "Node 69",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793838, 38.089060),
+            title: "Node 70",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793586, 38.089136),
+            title: "Node 71",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.786558, 38.088300),
+            title: "Node 72",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.775874, 38.091854),
+            title: "Node 73",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.803305, 38.089007),
+            title: "Node 74",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.782814, 38.092766),
+            title: "Node 75",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781669, 38.097316),
+            title: "Node 76",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.793934, 38.088751),
+            title: "Node 77",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781547, 38.092142),
+            title: "Node 78",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.775833, 38.091685),
+            title: "Node 79",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.770712, 38.085383),
+            title: "Node 80",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.788201, 38.087440),
+            title: "Node 81",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.804306, 38.090197),
+            title: "Node 82",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.777112, 38.093668),
+            title: "Node 83",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.786176, 38.086730),
+            title: "Node 84",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.783101, 38.083509),
+            title: "Node 85",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.776305, 38.094900),
+            title: "Node 86",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.781364, 38.090305),
+            title: "Node 87",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Marker({
+            position: new google.maps.LatLng(156.777484, 38.085425),
+            title: "Node 88",
+            icon: marker_icon_FF0000,
+            map: map
+        });
+
+        new google.maps.Polyline({
+            clickable: false,
+            geodesic: true,
+            strokeColor: "#FF0000",
+            strokeOpacity: 1.000000,
+            strokeWeight: 2,
+            map: map,
+            path: [
+                new google.maps.LatLng(156.781180, 38.083911),
+                new google.maps.LatLng(156.791121, 38.082644),
+                new google.maps.LatLng(156.794276, 38.088221),
+                new google.maps.LatLng(156.775877, 38.093925),
+                new google.maps.LatLng(156.793802, 38.089509),
+                new google.maps.LatLng(156.790695, 38.082688),
+                new google.maps.LatLng(156.781916, 38.083173),
+                new google.maps.LatLng(156.776686, 38.089865),
+                new google.maps.LatLng(156.803305, 38.089007),
+                new google.maps.LatLng(156.809635, 38.094470),
+                new google.maps.LatLng(156.775874, 38.091854),
+                new google.maps.LatLng(156.770446, 38.092309),
+                new google.maps.LatLng(156.782160, 38.083687),
+                new google.maps.LatLng(156.792161, 38.106170),
+                new google.maps.LatLng(156.793586, 38.089136),
+                new google.maps.LatLng(156.776660, 38.088273),
+                new google.maps.LatLng(156.780739, 38.083680),
+                new google.maps.LatLng(156.786558, 38.086682),
+                new google.maps.LatLng(156.782051, 38.083739),
+                new google.maps.LatLng(156.784819, 38.093851),
+                new google.maps.LatLng(156.798100, 38.089194),
+                new google.maps.LatLng(156.781644, 38.090451),
+                new google.maps.LatLng(156.793841, 38.089055),
+                new google.maps.LatLng(156.801890, 38.090580),
+                new google.maps.LatLng(156.779642, 38.083312),
+                new google.maps.LatLng(156.770968, 38.098851),
+                new google.maps.LatLng(156.794151, 38.088744),
+                new google.maps.LatLng(156.802899, 38.092010),
+            ]
+        });
+
+        new google.maps.Polyline({
+            clickable: false,
+            geodesic: true,
+            strokeColor: "#0000FF",
+            strokeOpacity: 1.000000,
+            strokeWeight: 2,
+            map: map,
+            path: [
+                new google.maps.LatLng(156.794187, 38.089786),
+                new google.maps.LatLng(156.783799, 38.093836),
+                new google.maps.LatLng(156.780739, 38.083680),
+                new google.maps.LatLng(156.774731, 38.093706),
+                new google.maps.LatLng(156.794276, 38.089416),
+                new google.maps.LatLng(156.783175, 38.089329),
+                new google.maps.LatLng(156.781180, 38.083911),
+                new google.maps.LatLng(156.790048, 38.101913),
+                new google.maps.LatLng(156.794195, 38.089518),
+                new google.maps.LatLng(156.791633, 38.103026),
+                new google.maps.LatLng(156.794267, 38.088235),
+                new google.maps.LatLng(156.786176, 38.086730),
+                new google.maps.LatLng(156.794486, 38.089316),
+                new google.maps.LatLng(156.793980, 38.089141),
+                new google.maps.LatLng(156.793934, 38.088751),
+                new google.maps.LatLng(156.782372, 38.091692),
+                new google.maps.LatLng(156.775833, 38.091685),
+                new google.maps.LatLng(156.776305, 38.094900),
+                new google.maps.LatLng(156.807413, 38.092218),
+                new google.maps.LatLng(156.808374, 38.099577),
+                new google.maps.LatLng(156.794386, 38.089278),
+                new google.maps.LatLng(156.786558, 38.088300),
+            ]
+        });
+
+        new google.maps.Polyline({
+            clickable: false,
+            geodesic: true,
+            strokeColor: "#008000",
+            strokeOpacity: 1.000000,
+            strokeWeight: 2,
+            map: map,
+            path: [
+                new google.maps.LatLng(156.794226, 38.089043),
+                new google.maps.LatLng(156.801511, 38.087137),
+                new google.maps.LatLng(156.794413, 38.089037),
+                new google.maps.LatLng(156.781669, 38.097316),
+                new google.maps.LatLng(156.781601, 38.081950),
+                new google.maps.LatLng(156.774804, 38.093672),
+                new google.maps.LatLng(156.793601, 38.089132),
+                new google.maps.LatLng(156.808586, 38.095939),
+                new google.maps.LatLng(156.781176, 38.083497),
+                new google.maps.LatLng(156.786191, 38.095911),
+                new google.maps.LatLng(156.794195, 38.089518),
+                new google.maps.LatLng(156.793034, 38.108345),
+                new google.maps.LatLng(156.793958, 38.088955),
+                new google.maps.LatLng(156.801620, 38.085300),
+                new google.maps.LatLng(156.793601, 38.089132),
+                new google.maps.LatLng(156.780292, 38.089219),
+                new google.maps.LatLng(156.779819, 38.083616),
+                new google.maps.LatLng(156.770712, 38.085383),
+                new google.maps.LatLng(156.793459, 38.088377),
+                new google.maps.LatLng(156.777112, 38.093668),
+                new google.maps.LatLng(156.793459, 38.088377),
+                new google.maps.LatLng(156.804306, 38.090197),
+                new google.maps.LatLng(156.802819, 38.090991),
+                new google.maps.LatLng(156.777484, 38.085425),
+                new google.maps.LatLng(156.794106, 38.088751),
+                new google.maps.LatLng(156.791273, 38.082874),
+                new google.maps.LatLng(156.802819, 38.090991),
+                new google.maps.LatLng(156.800989, 38.087606),
+                new google.maps.LatLng(156.793459, 38.088377),
+                new google.maps.LatLng(156.807648, 38.092228),
+                new google.maps.LatLng(156.794106, 38.088751),
+                new google.maps.LatLng(156.781364, 38.090305),
+            ]
+        });
+
+        new google.maps.Polyline({
+            clickable: false,
+            geodesic: true,
+            strokeColor: "#800080",
+            strokeOpacity: 1.000000,
+            strokeWeight: 2,
+            map: map,
+            path: [
+                new google.maps.LatLng(156.793838, 38.089060),
+                new google.maps.LatLng(156.785317, 38.088509),
+                new google.maps.LatLng(156.782480, 38.083371),
+                new google.maps.LatLng(156.781547, 38.092142),
+                new google.maps.LatLng(156.793972, 38.088828),
+                new google.maps.LatLng(156.793837, 38.089577),
+                new google.maps.LatLng(156.782287, 38.083225),
+                new google.maps.LatLng(156.782814, 38.092766),
+                new google.maps.LatLng(156.775928, 38.091684),
+                new google.maps.LatLng(156.793353, 38.088028),
+                new google.maps.LatLng(156.793838, 38.089060),
+                new google.maps.LatLng(156.805536, 38.089557),
+                new google.maps.LatLng(156.794336, 38.089626),
+                new google.maps.LatLng(156.788201, 38.087440),
+                new google.maps.LatLng(156.783101, 38.083509),
+                new google.maps.LatLng(156.784398, 38.088622),
+            ]
+        });
+
+    }
+</script>
+</head>
+<body style="margin:0px; padding:0px;" onload="initialize()">
+    <div id="map_canvas" style="width: 100%; height: 100%;" />
+</body>
+</html>
